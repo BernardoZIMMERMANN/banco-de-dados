@@ -1,0 +1,8 @@
+Entidade,Atributos (Chave Primária em Negrito)
+CLIENTE,"CPF_CNPJ, Nome, Telefone, Endereço"
+VEICULO,"Placa, Ano, Marca, Modelo, Cor, Cliente_CPF_CNPJ (FK)"
+MECANICO,"Cod_Mecanico, Nome, Endereço, Especialidade"
+EQUIPE,"Cod_Equipe, Nome_Equipe"
+OS (Ordem de Serviço),"Num_OS, Data_Emissao, Data_Conclusao_Prevista, Data_Entrega_Real, Valor_Total, Status, Placa_Veiculo (FK), Cod_Equipe (FK)"
+SERVICO_MODELO,"Cod_Servico, Descricao, Valor_Mao_Obra_Referencia"
+PECA,"Cod_Peca, Descricao, Valor_Unitario, Estoque"
